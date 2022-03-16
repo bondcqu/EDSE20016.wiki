@@ -1,0 +1,1 @@
+The use of this type of webspace is simple to use once the concept of how it works is apparent. Editing a wiki page on GitHub is very simple once the 'write what you want' paradigm using a markup language becomes a familiar one. However, setting up user accounts to enable collaborative editing could introduce some teaching overhead.
