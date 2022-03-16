@@ -10,11 +10,11 @@ From the technical standpoint, online sites offer remote access with various pri
 
 The following pages within this wiki explore the following details in the context of a GitHub wiki
 
-* [What can online sites offer for education in terms of technical aspects?](https://github.com/bondcqu/EDSE20016/wiki/What-can-online-sites-offer-for-education-in-terms-of-technical-aspects%3F)
-* [What do the settings of the sites you have explored allow you to do?](https://github.com/bondcqu/EDSE20016/wiki/What-do-the-settings-of-the-sites-you-have-explored-allow-you-to-do%3F)
-* [Can you multi-author, do you have privacy settings?](https://github.com/bondcqu/EDSE20016/wiki/Can-you-multi-author,-do-you-have-privacy-settings%3F)
-* [Can you customise the spaces?](https://github.com/bondcqu/EDSE20016/wiki/Can-you-customise-the-spaces%3F)
-* [What other technical considerations are important? Is it easy to use? What experience is needed to operate it?](https://github.com/bondcqu/EDSE20016/wiki/What-other-technical-considerations-are-important%3F-Is-it-easy-to-use%3F-What-experience-is-needed-to-operate-it%3F)
-* [What types of media can be shared on online sites?](https://github.com/bondcqu/EDSE20016/wiki/What-types-of-media-can-be-shared-on-online-sites%3F)
+* [What can online sites offer for education in terms of technical aspects?](https://github.com/bondcqu/EDSE20016/wiki/What-can-online-sites-offer-for-education-in-terms-of-technical-aspects)
+* [What do the settings of the sites you have explored allow you to do?](https://github.com/bondcqu/EDSE20016/wiki/What-do-the-settings-of-the-sites-you-have-explored-allow-you-to-do)
+* [Can you multi-author, do you have privacy settings?](https://github.com/bondcqu/EDSE20016/wiki/Can-you-multi-author,-do-you-have-privacy-settings)
+* [Can you customise the spaces?](https://github.com/bondcqu/EDSE20016/wiki/Can-you-customise-the-spaces)
+* [What other technical considerations are important? Is it easy to use? What experience is needed to operate it?](https://github.com/bondcqu/EDSE20016/wiki/What-other-technical-considerations-are-important)
+* [What types of media can be shared on online sites?](https://github.com/bondcqu/EDSE20016/wiki/What-types-of-media-can-be-shared-on-online-sites)
 
 Overall, a GitHub wiki would be appropriate for a class where a shared repository of information would be both useful and contributed to by students who have the motivation to learn a new skill. This would be a fantastic way to introduce students to some of the basics of coding and would assist them with becoming familiar with a key underlying tool in professional code development which is version control software.
