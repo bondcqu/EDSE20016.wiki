@@ -4,7 +4,11 @@ In this wiki students can contribute their own learning about a subject and be h
 
 ## The assessment
 
-* What can online sites offer for education in terms of technical aspects?
+Online sites can offer many advantages for education with most of these centring on accessibility (assuming students and staff have sufficient access) and their ability to offer a range of different modes for delivering and organising content. For instance, websites facilitate the hosting of an almost infinite array of audio-visual content while blogging services facilitate the sharing of ideas among peer groups and potentially to wider audiences as well. Alternatively, wikis allow for the collaborative collection and dissemination of data with an example being one of the most widely used educational websites, [Wikipedia](https://www.wikipedia.org/).
+
+The following pages within this wiki explore the following details in the context of a wiki
+
+* [What can online sites offer for education in terms of technical aspects?](https://github.com/bondcqu/EDSE20016/wiki/What-can-online-sites-offer-for-education-in-terms-of-technical-aspects%3F)
 * What do the settings of the sites you have explored allow you to do?
 * Can you multi-author, do you have privacy settings?
 * Can you customise the spaces?
