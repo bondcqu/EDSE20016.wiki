@@ -10,7 +10,6 @@ From the technical standpoint, online sites offer remote access with various pri
 
 The following pages within this wiki explore the following details in the context of a GitHub wiki
 
-* [What can online sites offer for education in terms of technical aspects?](https://github.com/bondcqu/EDSE20016/wiki/What-can-online-sites-offer-for-education-in-terms-of-technical-aspects)
 * [What do the settings of the sites you have explored allow you to do?](https://github.com/bondcqu/EDSE20016/wiki/What-do-the-settings-of-the-sites-you-have-explored-allow-you-to-do)
 * [Can you multi-author, do you have privacy settings?](https://github.com/bondcqu/EDSE20016/wiki/Can-you-multi-author,-do-you-have-privacy-settings)
 * [Can you customise the spaces?](https://github.com/bondcqu/EDSE20016/wiki/Can-you-customise-the-spaces)
