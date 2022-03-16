@@ -6,6 +6,8 @@ In this wiki students can contribute their own learning about a subject and be h
 
 Online sites can offer many advantages for education with most of these centring on accessibility (assuming students and staff have sufficient access) and their ability to offer a range of different modes for delivering and organising content. For instance, websites facilitate the hosting of an almost infinite array of audio-visual content while blogging services facilitate the sharing of ideas among peer groups and potentially to wider audiences as well. Alternatively, wikis allow for the collaborative collection and dissemination of data with an example being one of the most widely used educational websites, [Wikipedia](https://www.wikipedia.org/).
 
+From the technical standpoint, online sites offer remote access with various privileges being dictated by an administrator. These can include rights to edit or contribute and the places that may be accessed within the site. Interactions with the website can also be monitored, with inappropriate usage being blocked. The degree of visibility by the outside world can also be dictated by placing the online site behind password protection or the like.
+
 The following pages within this wiki explore the following details in the context of a wiki
 
 * [What can online sites offer for education in terms of technical aspects?](https://github.com/bondcqu/EDSE20016/wiki/What-can-online-sites-offer-for-education-in-terms-of-technical-aspects%3F)
