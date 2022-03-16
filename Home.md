@@ -8,7 +8,7 @@ Online sites can offer many advantages for education with most of these centring
 
 From the technical standpoint, online sites offer remote access with various privileges being dictated by an administrator. These can include rights to edit or contribute and the places that may be accessed within the site. Interactions with the website can also be monitored, with inappropriate usage being blocked. The degree of visibility by the outside world can also be dictated by placing the online site behind password protection or the like.
 
-The following pages within this wiki explore the following details in the context of a wiki
+The following pages within this wiki explore the following details in the context of a GitHub wiki
 
 * [What can online sites offer for education in terms of technical aspects?](https://github.com/bondcqu/EDSE20016/wiki/What-can-online-sites-offer-for-education-in-terms-of-technical-aspects%3F)
 * What do the settings of the sites you have explored allow you to do?
