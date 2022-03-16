@@ -22,6 +22,3 @@ This overview should be accompanied by significant evidence of your exploration 
 * a link to your website to demonstrate your technical skill in setting up this tool.
 
 It is expected that sufficient evidence is provided to support your claim to technical skill (such as a range of uploaded images, video or other files, links to external content etc.).
-
-## Here is a video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ?start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
